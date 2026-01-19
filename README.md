@@ -35,7 +35,7 @@ This project conducts an exploratory data analysis (EDA) on a self-collected sur
 
 ## Files
 - `eda.ipynb`: Jupyter notebook with full analysis and code.
-- `data/ai_usage_survey.csv`: Raw survey data (not included for privacy).
+- `data/ai_usage_survey.csv`: Raw survey data
 - `requirements.txt`: Python dependencies.
 
 ## Conclusion
