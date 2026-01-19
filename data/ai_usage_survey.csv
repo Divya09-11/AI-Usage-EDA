@@ -1,0 +1,56 @@
+Timestamp,Age,Current Status,Field of Education / Background,"Current Role
+(Example: Software Engineer, Civil Engineer, Student)",use AI tools,AI tools,Uses,Trusting AI outputs,Dependency,Working without AI,Effect on productivity,Effect on independent thinking and problem solving
+1/16/2026 13:29:31,22,Graduate ,Engineering,Graduate,Yes,"ChatGPT, Gemini, Github Copilot","Learning / Studying, Coding, Brainstorming, Productivity, Interview Preparation",3,"Yes, significantly",Not Really,3,Reduced
+1/16/2026 13:43:14,22,Currently Unemployed,Computer science ,Unemployed ,Yes,"ChatGPT, Gemini, Github Copilot","Learning / Studying, Coding, Brainstorming, Productivity, Interview Preparation",4,"Yes, slightly",Not Really,4,Not sure
+1/16/2026 14:06:27,24,Working Professional,Journalism ,Academic counselor ,Yes,"ChatGPT, Perplexity AI","Learning / Studying, Interview Preparation",4,"Yes, significantly",Yes,4,Improved
+1/16/2026 14:09:57,24,Currently Unemployed,Computer Applications,Unemployed,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Coding, Brainstorming, Productivity, Emotional Support, Interview Preparation",4,"Yes, significantly",Not Really,4,Reduced
+1/16/2026 14:12:44,22,Student,Engineering ,Electronics and Instrumentation Engineering ,Yes,ChatGPT,Learning / Studying,4,"Yes, slightly",Not Really,4,Improved
+1/16/2026 14:14:14,24,Working Professional,Mba ,Accountant ,Yes,"ChatGPT, Perplexity AI",Learning / Studying,3,"Yes, slightly",Yes,4,Not sure
+1/16/2026 14:14:33,22,Currently Unemployed,Engineering ,Unemployed ,Yes,"ChatGPT, Gemini, Github Copilot","Learning / Studying, Coding, Interview Preparation",5,"Yes, significantly",Yes,5,Not sure
+1/16/2026 14:18:32,21,Student,Bcom ,Student ,Yes,ChatGPT,"Learning / Studying, Interview Preparation,  ",3,"Yes, slightly",Not Really,3,Reduced
+1/16/2026 14:22:51,24,Working Professional,Engineering,Software engineer ,Yes,"ChatGPT, Gemini, Github Copilot",Productivity,3,"Yes, slightly",Not Really,4,Reduced
+1/16/2026 14:24:01,23,Student,Master's in Data science ,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Coding",4,"Yes, slightly",Yes,3,Reduced
+1/16/2026 14:24:25,22,Currently Unemployed,Engineering ,Analyst,Yes,"ChatGPT, Gemini, Github Copilot, Claude","Learning / Studying, Coding, Interview Preparation",4,"Yes, slightly",Not Really,2,Reduced
+1/16/2026 14:26:16,24,Working Professional,Engineering,Design Engineer ,Yes,ChatGPT,Learning / Studying,4,"Yes, significantly",Yes,3,Not sure
+1/16/2026 14:35:55,27,Working Professional,Finance ,Senior finance & accounting,Yes,"ChatGPT, Perplexity AI","Learning / Studying, Writing, Brainstorming, Emotional Support",4,"Yes, significantly",Not Really,4,Reduced
+1/16/2026 14:39:43,40,Working Professional,Master's in Business Administration,Team Lead - Finance and Accounts Operations,Yes,"ChatGPT, Gemini","Learning / Studying, Productivity",4,"Yes, slightly",Yes,3,Improved
+1/16/2026 14:46:40,24,Working Professional,MBA ,Insurance analyst ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing, Brainstorming, Productivity, Emotional Support, Interview Preparation",4,"Yes, slightly",Yes,4,Improved
+1/16/2026 14:48:21,24,Working Professional,B com,Senior operations representative ,Yes,"ChatGPT, Copilot","Learning / Studying, Writing",4,"Yes, significantly",Yes,5,No change
+1/16/2026 16:00:29,22,Student,BDS,Intern,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Writing, Productivity",3,"Yes, slightly",Not Really,4,Improved
+1/16/2026 16:33:40,21,Currently Unemployed,Btech,Student,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Coding, Productivity, Interview Preparation",3,"Yes, significantly",Not Really,3,Not sure
+1/16/2026 17:30:35,21,Student,Engineering Under graduate Engineering,Mechanical engineering ,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Brainstorming, Productivity, Interview Preparation, Ideas and innovation , projects , doubts clarification ",4,No change,Not Really,3,No change
+1/16/2026 17:46:42,21,Student,Engineering,Instrumentation,Yes,"ChatGPT, Gemini, Perplexity AI, Github Copilot","Learning / Studying, Coding, Writing, Interview Preparation",4,"Yes, significantly",Not Really,5,Reduced
+1/16/2026 17:55:55,22,Student,Engineering ,Student,Yes,"ChatGPT, Gemini, Grok","Learning / Studying, Writing, Brainstorming",4,"Yes, significantly",Not Really,4,Reduced
+1/16/2026 18:17:02,21,Student,UG,Student ,Yes,ChatGPT,"Learning / Studying, Writing, Brainstorming, Productivity, Emotional Support, Interview Preparation",4,"Yes, significantly",Yes,5,Improved
+1/16/2026 18:27:26,21,Working Professional,B E,Data analyst,Yes,"ChatGPT, Gemini, Perplexity AI, Github Copilot, Claude","Learning / Studying, Coding, Brainstorming, Productivity",4,"Yes, significantly",Not Really,5,Improved
+1/16/2026 18:45:28,21,Student,BTech,Students cse,Yes,"ChatGPT, Gemini","Learning / Studying, Coding, Interview Preparation",4,"Yes, significantly",Not Really,4,No change
+1/16/2026 18:59:01,21,Student,Electronics and instrumentation ,Electronics engineer ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing, Interview Preparation",3,"Yes, significantly",Not Really,3,Reduced
+1/16/2026 19:11:26,22,Student,Post Graduation Diploma in Management ,Student,Yes,"ChatGPT, Gemini","Learning / Studying, Productivity",3,"Yes, slightly",Not Really,3,No change
+1/16/2026 19:53:39,22,Currently Unemployed,Bca,Software testing trainee,Yes,"ChatGPT, Gemini, Github Copilot","Learning / Studying, Coding",3,"Yes, slightly",Not Really,4,Not sure
+1/16/2026 20:23:54,24,Working Professional,Electronics Engineer ,Verification Engineer ,Yes,"ChatGPT, Gemini, Perplexity AI, Github Copilot, Claude","Learning / Studying, Coding, Writing, Brainstorming, Productivity, Interview Preparation",3,"Yes, slightly",Not Really,4,Reduced
+1/16/2026 20:49:45,24,Student,MBA ,Student ,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Brainstorming, Productivity, Interview Preparation",4,"Yes, slightly",Not Really,4,Not sure
+1/17/2026 0:10:36,21,Student,engineering ,student,Yes,"ChatGPT, Gemini, Perplexity AI, Github Copilot, Claude","Learning / Studying, Coding, Writing, Brainstorming, Productivity, Interview Preparation",3,"Yes, slightly",Not Really,5,No change
+1/17/2026 10:20:11,22,Working Professional,Engineering ,Software Engineer ,Yes,"ChatGPT, Gemini, Perplexity AI, Github Copilot, Claude","Learning / Studying, Coding, Interview Preparation",4,"Yes, significantly",Yes,4,Reduced
+1/17/2026 13:13:38,23,Student,BE in Civil Engineering ,Civil Engineer,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Writing, Brainstorming, Productivity",3,"Yes, slightly",Yes,4,No change
+1/17/2026 13:38:42,16,Student,10th std ,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing, Emotional Support",4,"Yes, slightly",Not Really,2,Reduced
+1/17/2026 13:39:07,16,Student,High School ,Student ,Yes,"ChatGPT, Gemini",Learning / Studying,4,"Yes, slightly",Not Really,4,Not sure
+1/17/2026 13:41:33,16,Student,10th standard ,Student,Yes,Gemini,Learning / Studying,5,No change,Yes,1,Improved
+1/17/2026 13:42:42,15,Student,10th std,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing",3,"Yes, significantly",Not Really,2,Reduced
+1/17/2026 13:44:02,16,Student,10th std,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Coding, Writing",4,"Yes, significantly",Not Really,2,Reduced
+1/17/2026 14:00:09,18,Student,Pcmc,2nd year pu Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Coding, Writing, Brainstorming, Productivity, Emotional Support",5,"Yes, significantly",Not Really,5,Improved
+1/17/2026 14:43:57,14,Student,9th,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing",3,"Yes, slightly",Not Really,2,Not sure
+1/17/2026 14:50:27,15,Student,9th STD,Student,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Writing",3,"Yes, slightly",Yes,3,Not sure
+1/17/2026 15:01:48,14,Student,Studying ,Student,Yes,ChatGPT,Learning / Studying,3,"Yes, slightly",Not Really,2,Reduced
+1/17/2026 15:06:37,13,Student,Primary education ,Student ,Yes,Perplexity AI,Learning / Studying,3,"Yes, slightly",Yes,5,Not sure
+1/17/2026 15:23:52,16,Student,10th icse,Student,Yes,"ChatGPT, Gemini","Learning / Studying, Writing, Productivity",3,"Yes, slightly",Yes,3,Reduced
+1/17/2026 15:26:51,14,Student,School Icse science ,Student ,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Writing",3,"Yes, slightly",Not Really,4,Improved
+1/17/2026 16:07:18,22,Student,Cyber Security,Student,Yes,"ChatGPT, Gemini, Perplexity AI, Claude","Learning / Studying, Coding, Brainstorming, Productivity",3,"Yes, significantly",Not Really,4,Improved
+1/17/2026 18:13:35,14,Student,Environments ,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing",3,"Yes, slightly",Not Really,4,Improved
+1/17/2026 18:21:34,20,Student,B.tech,Student,Yes,"ChatGPT, Perplexity AI","Learning / Studying, Coding",3,No change,Not Really,4,Improved
+1/17/2026 18:30:10,14,Student,School ,Student ,Yes,"ChatGPT, Gemini, Perplexity AI","Learning / Studying, Writing, ",2,"Yes, slightly",Yes,2,Improved
+1/17/2026 18:41:19,16,Student,10th,Student ,Yes,Gemini,"Learning / Studying, Coding",2,No change,Not Really,1,Improved
+1/17/2026 20:06:46,21,Student,Btech,Student,Yes,"ChatGPT, Gemini, Github Copilot, Claude","Learning / Studying, Coding, Writing, Brainstorming",4,"Yes, significantly",Not Really,5,No change
+1/17/2026 20:51:41,15,Student,9,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing, ",3,No change,Not Really,3,Reduced
+1/17/2026 21:56:02,22,Student,Medicine,Student ,Yes,ChatGPT,Learning / Studying,2,No change,Yes,3,Reduced
+1/18/2026 7:04:27,52,Working Professional,Tourism & Hospitality,Sn.General Manager & Director for Hotels & Resorts,Yes,Gemini,"Learning / Studying, Brainstorming, Productivity",4,"Yes, slightly",Not Really,2,Improved
+1/18/2026 7:09:45,14,Student,9th grade ,Student ,Yes,"ChatGPT, Gemini","Learning / Studying, Writing, Brainstorming",3,"Yes, slightly",Yes,3,No change
